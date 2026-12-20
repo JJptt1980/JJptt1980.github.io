@@ -2,55 +2,105 @@
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JJptt（大膏人）｜AI 開發日誌與 App 作品</title>
-<meta name="description" content="JJptt（大膏人）的官方首頁：一個普通爸爸用 AI 做 App 的開發日誌、所有 App 與小工具下載、YouTube 頻道 @ddd9527。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>JJptt｜AI 開發日誌與 App 作品</title>
+<meta name="description" content="JJptt的官方首頁：一個普通爸爸用 AI 做 App 的開發日誌、所有 App 與小工具下載、YouTube 頻道 @ddd9527。">
 <link rel="canonical" href="https://jjptt1980.github.io/">
-<meta property="og:title" content="JJptt（大膏人）｜AI 開發日誌與 App 作品">
+<meta property="og:title" content="JJptt｜AI 開發日誌與 App 作品">
 <meta property="og:description" content="一個普通爸爸用 AI 做 App 的開發日誌、App 下載與 YouTube。">
 <meta property="og:url" content="https://jjptt1980.github.io/">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"JJptt","alternateName":["大膏人","JJptt1980"],"url":"https://jjptt1980.github.io/",
+{"@context":"https://schema.org","@type":"Person","name":"JJptt","alternateName":["JJptt1980"],"url":"https://jjptt1980.github.io/",
 "sameAs":["https://www.youtube.com/@ddd9527","https://github.com/JJptt1980"]}
 </script>
 <style>
 @font-face{font-family:JJSans;src:url(fonts/jj-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:JJSans;src:url(fonts/jj-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
-body{font-family:JJSans,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.7;color:#1d1d1f;background:#fafafa}
-h1{font-size:2rem;margin:.2em 0}h2{margin-top:2em;border-bottom:1px solid #ddd;padding-bottom:.2em}
-a{color:#0a64d6}ul{padding-left:1.2em}li{margin:.5em 0}.sub{color:#555}
-.links a{display:inline-block;margin:.3em .6em .3em 0;padding:.4em .9em;border:1px solid #0a64d6;border-radius:999px;text-decoration:none}
-footer{margin-top:3em;color:#888;font-size:.85rem}
+:root{--bg:#f2f2f7;--card:#fff;--text:#1c1c1e;--sub:#48484a;--line:#d1d1d6;--accent:#0a64d6;--accent-text:#fff;--bar:rgba(242,242,247,.8)}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f2f2f7;--sub:#c7c7cc;--line:#38383a;--accent:#4c9bff;--accent-text:#000;--bar:rgba(0,0,0,.7)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:JJSans,-apple-system,system-ui,sans-serif;font-size:1.0625rem;line-height:1.5;color:var(--text);background:var(--bg)}
+a{color:var(--accent);text-decoration:none}
+.bar{position:sticky;top:0;z-index:9;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;
+ background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--line)}
+.bar b{font-size:1.0625rem}
+.bar nav{display:flex;gap:4px}.bar nav a{display:inline-flex;align-items:center;min-height:44px;min-width:64px;justify-content:center;padding:0 12px;border-radius:10px;font-size:1rem;font-weight:700}
+.bar nav a:active{background:var(--line)}
+main{max-width:720px;margin:0 auto;padding:24px 24px 48px}
+h1{font-size:2rem;line-height:1.2;margin:8px 0 12px}
+h2{font-size:1.5rem;line-height:1.25;margin:32px 0 12px}
+.lead{color:var(--sub);margin:0 0 24px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;background:var(--accent);color:var(--accent-text);font-weight:700}
+.btn.ghost{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.text-link{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font-size:.9375rem}
+.stack{display:grid;gap:12px}
+.list{margin:0;padding:0;list-style:none;background:var(--card);border-radius:12px;overflow:hidden}
+.list li+li .row{border-top:.5px solid var(--line)}
+.list .row{border-radius:0;background:transparent}
+.list li+li{margin-left:0}
+.row{display:flex;align-items:center;gap:16px;min-height:64px;padding:12px 16px;background:var(--card);border-radius:12px;color:var(--text)}
+.icon{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--accent-text);font-weight:700;font-size:1.125rem}
+.row .t{flex:1;min-width:0}
+.row .name{display:block;font-weight:700}
+.row .desc{display:block;color:var(--sub);font-size:.9375rem;line-height:1.4}
+.tag{display:inline-block;margin-top:4px;padding:0 8px;border:1px solid var(--line);border-radius:6px;font-size:.8125rem;color:var(--sub)}
+.chev{flex:none;width:16px;height:16px;stroke:var(--sub);fill:none;stroke-width:2}
+.ext{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;margin-left:6px;vertical-align:-2px}
+.btn,.row{transition:transform .15s ease,opacity .15s ease}
+.btn:active,.row:active{transform:scale(.98);opacity:.85}
+section{animation:rise .3s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+footer{max-width:720px;margin:0 auto;padding:32px 24px 40px;color:var(--sub);font-size:.8125rem}
 </style>
 </head>
 <body>
-<header>
-<h1>JJptt（大膏人）</h1>
-<p class="sub">一個普通爸爸，用 AI 做自己要用的 App，把過程和翻車都記下來。</p>
-<p class="links">
-<a href="https://www.youtube.com/@ddd9527">YouTube @ddd9527</a>
-<a href="https://github.com/JJptt1980">GitHub</a>
-</p>
+<header class="bar">
+ <b>JJptt</b>
+ <nav><a href="#videos">看影片</a><a href="#apps">看 App</a></nav>
 </header>
+<main>
+<section>
+ <h1>用 AI 做自己要用的 App</h1>
+ <p class="lead">一個普通爸爸，把做 App 的過程和 AI 翻車都記下來。</p>
+ <a class="btn" href="https://www.youtube.com/@ddd9527">看最新影片<svg class="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+ <a class="text-link" href="https://github.com/JJptt1980">GitHub：所有程式碼<svg class="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+</section>
 
-<h2>AI 開發日誌</h2>
-<p>每集講一個我用 AI 做出來的東西，和中間怎麼被 AI 搞。影片在 YouTube。</p>
+<section id="videos">
+ <h2>AI 開發日誌</h2>
+ <a class="row" href="https://www.youtube.com/@ddd9527">
+  <span class="icon" style="background:#ff0000;color:#fff">▶</span>
+  <span class="t"><span class="name">YouTube 頻道 @ddd9527</span><span class="desc">每集講一個 AI 做出來的東西，和中間怎麼被 AI 搞。</span></span>
+  <svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+ </a>
+</section>
 
-<h2>App 與網頁工具</h2>
-<ul>
-<li><a href="https://github.com/JJptt1980/SocialDownloader-releases">SocialDownloader</a>：極簡的 Android 影片下載工具，分享就下載。</li>
-<li><a href="https://jjptt1980.github.io/king-of-the-court-98/">單挑之王 98</a>：1 對 1 輪轉單挑的場邊記分板，網頁版＋Android。</li>
-<li><a href="https://jjptt1980.github.io/DB-radar/">熱點雷達</a>：司機用的個人熱點雷達。</li>
-<li><a href="https://jjptt1980.github.io/find-elder/">尋找大長老</a>：好玩的雷達網頁：尋寶、附近好吃的、私房地圖。</li>
-<li><a href="https://jjptt1980.github.io/metapulse/">MetaPulse</a>：飲食、斷食與用藥記錄。</li>
-<li><a href="https://jjptt1980.github.io/fantasy-baseball/">選秀大師</a>：Yahoo Fantasy Baseball 輔助工具。</li>
-<li><a href="https://github.com/JJptt1980/5G-Proxy-Pro">5G Proxy Pro</a>：把手機行動網路分享成 SOCKS5 代理。</li>
-</ul>
+<section id="apps">
+ <h2>App 與網頁工具</h2>
+ <ul class="list">
+  <li><a class="row" href="https://github.com/JJptt1980/SocialDownloader-releases"><span class="icon" style="background:#ff3b30;color:#fff">S</span><span class="t"><span class="name">SocialDownloader</span><span class="desc">看到影片按分享，就下載到手機。</span><span class="tag">Android</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://jjptt1980.github.io/king-of-the-court-98/"><span class="icon" style="background:#ff9500;color:#fff">單</span><span class="t"><span class="name">單挑之王 98</span><span class="desc">籃球 1 對 1 輪流單挑的場邊記分板。</span><span class="tag">網頁版＋Android</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://jjptt1980.github.io/DB-radar/"><span class="icon" style="background:#34c759;color:#fff">熱</span><span class="t"><span class="name">熱點雷達</span><span class="desc">外送、計程車司機看哪裡比較好接單。</span><span class="tag">網頁版</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://jjptt1980.github.io/find-elder/"><span class="icon" style="background:#5856d6;color:#fff">長</span><span class="t"><span class="name">尋找大長老</span><span class="desc">尋寶、找附近好吃的、記自己的私房地圖。</span><span class="tag">網頁版</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://jjptt1980.github.io/metapulse/"><span class="icon" style="background:#af52de;color:#fff">M</span><span class="t"><span class="name">MetaPulse</span><span class="desc">記錄飲食、斷食和吃藥。</span><span class="tag">網頁版</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://jjptt1980.github.io/fantasy-baseball/"><span class="icon" style="background:#007aff;color:#fff">選</span><span class="t"><span class="name">選秀大師</span><span class="desc">玩 Yahoo 夢幻棒球時，幫你挑選手。</span><span class="tag">網頁版</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+  <li><a class="row" href="https://github.com/JJptt1980/5G-Proxy-Pro"><span class="icon" style="background:#8e8e93;color:#fff">5G</span><span class="t"><span class="name">5G Proxy Pro</span><span class="desc">把手機網路分享給自己的另一台裝置，進階用。</span><span class="tag">Android</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></li>
+ </ul>
+</section>
 
-<h2>瀏覽器小工具</h2>
-<p><a href="https://jjptt1980.github.io/tools-promo/">小工具介紹頁</a>，或到 <a href="https://jjptt1980.github.io/userscripts/">使用者腳本總表</a> 一鍵安裝。</p>
-
+<section>
+ <h2>瀏覽器小工具</h2>
+ <p class="lead">在瀏覽器裡加小功能，不用裝 App。</p>
+ <div class="stack">
+  <a class="btn ghost" href="https://jjptt1980.github.io/tools-promo/">看小工具介紹</a>
+  <a class="btn ghost" href="https://jjptt1980.github.io/userscripts/">一鍵安裝使用者腳本</a>
+ </div>
+</section>
+</main>
 <footer>字型：JJSans（OFL 授權，<a href="fonts/OFL.txt">授權條款</a>）</footer>
 </body>
 </html>
