@@ -89,7 +89,7 @@ footer{max-width:720px;margin:0 auto;padding:32px 24px 40px;color:var(--sub);fon
  i.querySelector('button').addEventListener('click',end);
  function go(){var p=v.play();if(p&&p.catch)p.catch(function(e){window.__introErr=e.name})}
  go();v.addEventListener('canplay',function(){if(v.paused)go()},{once:true});
- setTimeout(end,4500);
+ setTimeout(end,8000);v.addEventListener('playing',function(){setTimeout(end,4000)},{once:true});
 })();
 </script>
 <header class="bar">
